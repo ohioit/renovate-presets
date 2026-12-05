@@ -118,10 +118,10 @@ backend = "npm:oxfmt"
 specifiers = ["0.78.0"]
 
 [[tools."npm:renovate"]]
-version = "44.237.1"
-aube = { path = "locks/npm-renovate/44.237.1~8939fb53", digest = "sha256:45555a13d97a4a0cbc3aaa27a2aa35f2cd5b0aea00b376482d54f8dbbc9bc8ac" }
+version = "45.11.2"
+aube = { path = "locks/npm-renovate/45.11.2~8939fb53", digest = "sha256:eecf9d7ca1b18501d689296a0c2857b892296966e4ef996d32aa5299f64375f8" }
 backend = "npm:renovate"
-specifiers = ["44.237.1"]
+specifiers = ["45.11.2"]
 
 [tools."npm:renovate".options]
 allow_builds = '["re2"]'
