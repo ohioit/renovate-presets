@@ -1,5 +1,36 @@
 # Changelog
 
+## [3.0.0](https://github.com/ohioit/renovate-presets/compare/2.1.0...3.0.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* **mise:** Update tool npm:renovate (44.237.1 ➔ 45.14.1) ([#41](https://github.com/ohioit/renovate-presets/issues/41))
+* **mise:** Update tool aqua:koalaman/shellcheck (0.11.0 ➔ 0.12.0) ([#43](https://github.com/ohioit/renovate-presets/issues/43))
+* **mise:** Update tool npm:oxfmt (0.78.0 ➔ 0.81.0) ([#36](https://github.com/ohioit/renovate-presets/issues/36))
+
+### Features
+
+* **ansibleRhel8:** Limit robertdebock.logrotate to &lt;2.12.0 ([#46](https://github.com/ohioit/renovate-presets/issues/46)) ([0804806](https://github.com/ohioit/renovate-presets/commit/0804806ec394460c4d89de3fbb998dc83ba27504))
+* **mise:** Update tool aqua:koalaman/shellcheck (0.11.0 ➔ 0.12.0) ([#43](https://github.com/ohioit/renovate-presets/issues/43)) ([5e4dba4](https://github.com/ohioit/renovate-presets/commit/5e4dba447baf69f56524caa5f76a4380efea21e0))
+* **mise:** Update tool npm:oxfmt (0.78.0 ➔ 0.81.0) ([#36](https://github.com/ohioit/renovate-presets/issues/36)) ([9377d71](https://github.com/ohioit/renovate-presets/commit/9377d71e043203c31e8be6d014136fd8e8d7bfa4))
+
+
+### Continuous Integration
+
+* **github-action:** update action actions/create-github-app-token (v3.3.0 ➔ v3.4.0) ([#37](https://github.com/ohioit/renovate-presets/issues/37)) ([a55cd9c](https://github.com/ohioit/renovate-presets/commit/a55cd9c579ad9b54c12bc03e257928bd7e522c63))
+* **github-action:** update action jdx/mise-action (v5.2.8 ➔ v5.5.0) ([#35](https://github.com/ohioit/renovate-presets/issues/35)) ([0b0f406](https://github.com/ohioit/renovate-presets/commit/0b0f40694ec605a0fa96bbe12d87c7ee78d82cd1))
+
+
+### Miscellaneous Chores
+
+* **mise:** update tool aqua:evilmartians/lefthook (2.2.2 ➔ 2.2.4) ([#40](https://github.com/ohioit/renovate-presets/issues/40)) ([e61dba5](https://github.com/ohioit/renovate-presets/commit/e61dba5e7f1161951a15e9685d4b41bf43ed213e))
+* **mise:** update tool aqua:zizmorcore/zizmor (1.32.0 ➔ 1.33.1) ([#39](https://github.com/ohioit/renovate-presets/issues/39)) ([7716847](https://github.com/ohioit/renovate-presets/commit/77168470d7876c1fc7d7ec968625981d8c72e450))
+* **mise:** update tool node (26.13.1 ➔ v26.14.0) ([#42](https://github.com/ohioit/renovate-presets/issues/42)) ([db8411a](https://github.com/ohioit/renovate-presets/commit/db8411ac8e18958a71e1a5160be15da22f4103da))
+* **mise:** update tool npm:renovate (44.237.1 ➔ 44.264.1) ([#34](https://github.com/ohioit/renovate-presets/issues/34)) ([018af9e](https://github.com/ohioit/renovate-presets/commit/018af9ee575c2e8d5a7703dfb910de560f667320))
+* **mise:** Update tool npm:renovate (44.237.1 ➔ 45.14.1) ([#41](https://github.com/ohioit/renovate-presets/issues/41)) ([0f30643](https://github.com/ohioit/renovate-presets/commit/0f30643b431452066d1e70c1be869633f437c537))
+* **mise:** upgrade lockfile format from v3 to v5 ([#45](https://github.com/ohioit/renovate-presets/issues/45)) ([cab946a](https://github.com/ohioit/renovate-presets/commit/cab946aa059163508c787895104b78900ec9e39e))
+
 ## [2.1.0](https://github.com/ohioit/renovate-presets/compare/2.0.0...2.1.0) (2026-11-16)
 
 
