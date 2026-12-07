@@ -57,6 +57,13 @@
       allowedVersions: "<3.0.0",
     },
     {
+      // robertdebock.logrotate 2.12.0 requires ansible-core 2.20
+      description: "rhel8-compat: Hold robertdebock.logrotate to 2.11.x",
+      matchManagers: ["ansible-galaxy"],
+      matchPackageNames: ["robertdebock.logrotate"],
+      allowedVersions: "<2.12.0",
+    },
+    {
       // community.vmware 5.0.0 requires ansible-core 2.17, so 4.x is the last line that installs
       // alongside the ansible-core hold above.
       description: "rhel8-compat: Hold community.vmware to 4.x",
