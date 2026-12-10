@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.1](https://github.com/ohioit/renovate-presets/compare/3.0.0...3.0.1) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **mise:** update tool aqua:evilmartians/lefthook (2.2.4 ➔ 2.3.1) ([#47](https://github.com/ohioit/renovate-presets/issues/47)) ([e51fa43](https://github.com/ohioit/renovate-presets/commit/e51fa43c0897051187942e41b65a054533ea92b4))
+* **mise:** update tool node (26.14.0 ➔ v26.15.0) ([#49](https://github.com/ohioit/renovate-presets/issues/49)) ([c5b48b8](https://github.com/ohioit/renovate-presets/commit/c5b48b8c7915a1f4cb9f2279b3b14dee08206da6))
+* **mise:** update tool npm:renovate (45.14.1 ➔ 45.17.1) ([#48](https://github.com/ohioit/renovate-presets/issues/48)) ([b227f69](https://github.com/ohioit/renovate-presets/commit/b227f6921c3f9635dec6a55833977687fc7bbcb1))
+
 ## [3.0.0](https://github.com/ohioit/renovate-presets/compare/2.1.0...3.0.0) (2026-12-07)
 
 
