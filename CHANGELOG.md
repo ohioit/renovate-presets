@@ -1,5 +1,33 @@
 # Changelog
 
+## [4.0.0](https://github.com/ohioit/renovate-presets/compare/3.0.0...4.0.0) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* **mise:** Update tool npm:oxfmt (0.81.0 ➔ 0.82.0) ([#54](https://github.com/ohioit/renovate-presets/issues/54))
+
+### Features
+
+* **mise:** Update tool npm:oxfmt (0.81.0 ➔ 0.82.0) ([#54](https://github.com/ohioit/renovate-presets/issues/54)) ([e0a4dde](https://github.com/ohioit/renovate-presets/commit/e0a4dded50914b6fbb47a3883f017fd2984de039))
+
+
+### Continuous Integration
+
+* **github-action:** update action googleapis/release-please-action (v5.0.0 ➔ v5.0.2) ([#55](https://github.com/ohioit/renovate-presets/issues/55)) ([d24f8f4](https://github.com/ohioit/renovate-presets/commit/d24f8f4af9c1fe6def877e77dfe64f2ba4e093ff))
+* **github-action:** update action jdx/mise-action (v5.5.0 ➔ v5.6.0) ([#53](https://github.com/ohioit/renovate-presets/issues/53)) ([a82e576](https://github.com/ohioit/renovate-presets/commit/a82e5763d8ab22ec0529acbf54112436933eab19))
+
+
+### Miscellaneous Chores
+
+* **mise:** lock file maintenance tool ([#56](https://github.com/ohioit/renovate-presets/issues/56)) ([99a54e6](https://github.com/ohioit/renovate-presets/commit/99a54e699033e63ca728fc848eb7af51eda02ff3))
+* **mise:** update tool aqua:evilmartians/lefthook (2.2.4 ➔ 2.3.1) ([#47](https://github.com/ohioit/renovate-presets/issues/47)) ([e51fa43](https://github.com/ohioit/renovate-presets/commit/e51fa43c0897051187942e41b65a054533ea92b4))
+* **mise:** update tool aqua:evilmartians/lefthook (2.3.1 ➔ 2.3.2) ([#51](https://github.com/ohioit/renovate-presets/issues/51)) ([6c2daba](https://github.com/ohioit/renovate-presets/commit/6c2daba0ac2a9d972f6c46f61d0c6b6432d52e82))
+* **mise:** update tool node (26.14.0 ➔ v26.15.0) ([#49](https://github.com/ohioit/renovate-presets/issues/49)) ([c5b48b8](https://github.com/ohioit/renovate-presets/commit/c5b48b8c7915a1f4cb9f2279b3b14dee08206da6))
+* **mise:** update tool npm:renovate (45.14.1 ➔ 45.17.1) ([#48](https://github.com/ohioit/renovate-presets/issues/48)) ([b227f69](https://github.com/ohioit/renovate-presets/commit/b227f6921c3f9635dec6a55833977687fc7bbcb1))
+* **mise:** update tool npm:renovate (45.17.1 ➔ 45.28.5) ([#52](https://github.com/ohioit/renovate-presets/issues/52)) ([aa8e289](https://github.com/ohioit/renovate-presets/commit/aa8e289ca16ac873cf6269bcf5bd73e03eac32fb))
+* **mise:** update tool npm:renovate (45.28.5 ➔ 45.30.2) ([#57](https://github.com/ohioit/renovate-presets/issues/57)) ([97a9dc4](https://github.com/ohioit/renovate-presets/commit/97a9dc4d96e1a7b50ed91e5adb83a59fe6369be6))
+
 ## [3.0.0](https://github.com/ohioit/renovate-presets/compare/2.1.0...3.0.0) (2026-12-07)
 
 
