@@ -230,11 +230,14 @@ backend = "npm:oxfmt"
 specifiers = ["0.82.0"]
 
 [[tools."npm:renovate"]]
-version = "45.30.2"
-aube = { path = "locks/npm-renovate/45.30.2~8939fb53", digest = "sha256:797d478e45e87e6750b351f048860e8eaeb12c828dd735a88cf512aae391b886" }
+version = "45.41.3"
+aube = { path = "locks/npm-renovate/45.41.3~8939fb53", digest = "sha256:0b31992eac95d1e3f5f63ba20331ce263ce8afd7e292356e9378effeae8b1a63" }
 backend = "npm:renovate"
-specifiers = ["45.30.2"]
+specifiers = ["45.41.3"]
 
 [tools."npm:renovate".options]
 allow_builds = '["re2"]'
 trust_policy_excludes = '["@yarnpkg/libzip"]'
+
+[tools."npm:renovate".provenance]
+repository = "github.com/renovatebot/renovate"
