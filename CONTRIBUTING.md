@@ -47,12 +47,16 @@ from `main`. Waiting for a release only holds a change back from consumers who p
 <type>(<optional scope>): <description>
 ```
 
-| Type                                                  | Use for                                             | Release |
-| ----------------------------------------------------- | --------------------------------------------------- | ------- |
-| `fix`                                                 | a rule that behaved wrongly                         | patch   |
-| `feat`                                                | a new preset or rule, or a widened rule             | minor   |
-| `feat!` / `fix!`                                      | a change that alters what consumers get updates for | major   |
-| `chore`, `ci`, `docs`, `refactor`, `build`, `deps`, … | everything else                                     | patch   |
+| Type                                            | Use for                                             | Release |
+| ----------------------------------------------- | --------------------------------------------------- | ------- |
+| `fix`                                           | a rule that behaved wrongly                         | patch   |
+| `feat`                                          | a new preset or rule, or a widened rule             | minor   |
+| `feat!` / `fix!`                                | a change that alters what consumers get updates for | major   |
+| `perf`, `refactor`, `revert`, `deps`            | other changes to the presets                        | patch   |
+| `chore`, `ci`, `docs`, `style`, `test`, `build` | changes that don't affect consumers                 | none    |
+
+Commits that only touch `.github/` or `.mise/` never count towards a release, whatever their type, so
+tool and workflow updates don't reach consumers as new versions.
 
 Examples:
 
@@ -62,8 +66,9 @@ feat(kubectl): allow 1.37
 feat(default)!: drop the helm commit message override
 ```
 
-A `!` (or a `BREAKING CHANGE:` footer) always means a major release. A message that is not a
-conventional commit is left out of the changelog and does not count towards a release.
+Outside those two directories, a `!` (or a `BREAKING CHANGE:` footer) always means a major release,
+even on a type that normally releases nothing. A message that is not a conventional commit is left
+out of the changelog and does not count towards a release.
 
 ## Editing presets
 
@@ -116,8 +121,9 @@ Tools are declared in [`.mise/config.toml`](./.mise/config.toml).
 
 Releases are automated by [release-please](https://github.com/googleapis/release-please):
 
-1. Every merge to `main` opens or updates a `chore(release): X.Y.Z` pull request. It bumps the
-   version from the commits merged since the last release and writes `CHANGELOG.md`.
+1. Merging a [releasable change](#commit-messages) to `main` opens or updates a
+   `chore(release): X.Y.Z` pull request. It bumps the version from the commits merged since the last
+   release and writes `CHANGELOG.md`.
 2. **Merge that pull request to release.** Merging it creates the `X.Y.Z` tag and GitHub release.
 
 Several changes can go out together by leaving it open. To force a specific version, add a
