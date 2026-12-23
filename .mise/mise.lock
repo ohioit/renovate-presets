@@ -233,10 +233,10 @@ specifiers = ["0.83.0"]
 repository = "github.com/oxc-project/oxc"
 
 [[tools."npm:renovate"]]
-version = "45.41.3"
-aube = { path = "locks/npm-renovate/45.41.3~8939fb53", digest = "sha256:0b31992eac95d1e3f5f63ba20331ce263ce8afd7e292356e9378effeae8b1a63" }
+version = "45.44.4"
+aube = { path = "locks/npm-renovate/45.44.4~8939fb53", digest = "sha256:ad6e9ba52186ff6cf2d395cb74d353aafd1a0dff1f6ea859c6b2e1b08e745534" }
 backend = "npm:renovate"
-specifiers = ["45.41.3"]
+specifiers = ["45.44.4"]
 
 [tools."npm:renovate".options]
 allow_builds = '["re2"]'
