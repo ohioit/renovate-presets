@@ -3,7 +3,7 @@
 "aqua:evilmartians/lefthook" = "2.3.3"
 "aqua:koalaman/shellcheck" = "0.12.0"
 "aqua:rhysd/actionlint" = "1.7.12"
-"aqua:zizmorcore/zizmor" = "1.33.1"
+"aqua:zizmorcore/zizmor" = "1.34.0"
 "node" = "26.15.1"
 "npm:oxfmt" = "0.83.0"
 
